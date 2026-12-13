@@ -1,0 +1,21 @@
+{
+  "name": "韩语学习",
+  "short_name": "韩语学习",
+  "description": "从零基础到 TOPIK 6 的韩语课程、听读写与日常口语练习。",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "zh-Hans",
+  "background_color": "#f7f8fc",
+  "theme_color": "#0e6958",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "发音专项", "url": "pronunciation.html", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
