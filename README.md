@@ -10,6 +10,16 @@
 
 装好后建议在页面底部点一次 **下载发音供离线使用（约 17 MB）**，之后没网也能播放所有发音。
 
+## 电脑桌面图标（Windows）
+
+运行下面这条，会在桌面建立「韩语学习」图标，点开后用 Edge 的独立窗口打开（没有网址栏）：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\desktop-shortcut.ps1
+```
+
+图标文件在 `desktop/hanguk.ico`（`node scripts/make-ico.mjs` 可重新生成）。
+
 ## 进度和备份
 
 - 学习进度、练习记录都只保存在这台手机上，不需要登录。
