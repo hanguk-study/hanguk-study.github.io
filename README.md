@@ -27,7 +27,7 @@ npm run icons     # 重新生成主屏幕图标
 npm run deploy    # 打包并发布到 GitHub Pages（gh-pages 分支）
 ```
 
-网址：https://jiayongchew2.github.io/korean-learning-app/
+网址：https://hanguk-study.github.io/
 
 改完代码后：`git push` 保存源码，`npm run deploy` 更新手机上的 App。
 
